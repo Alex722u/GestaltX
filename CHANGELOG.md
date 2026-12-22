@@ -2,6 +2,14 @@
 
 English | [简体中文](CHANGELOG_ZH-CN.md)
 
+## [1.2.3] - 2026-12-23
+
+Build `12230022`.
+
+### Fixed
+
+- Fixed several LiveContainer issues.
+
 ## [1.2.1] - 2026-12-22
 
 Build `12222343`.
