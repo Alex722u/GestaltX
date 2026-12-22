@@ -17,7 +17,7 @@
 
 ### 修复
 
-- 修复 GestaltX 在 LiveContainer 内运行时可能导致 LiveContainer 证书与 App Group 数据丢失的问题。现在会拒绝使用受保护的 LiveContainer/App Group 容器，请额外提供一个未使用的 App Group 或独立安装 GestaltX。
+- 修复 GestaltX 在 LiveContainer 内运行时可能导致 LiveContainer 证书与 App Group 数据丢失的问题。iOS 27.3 及以上会拒绝使用受保护的 LiveContainer/App Group 容器（请额外提供一个未使用的 App Group 或独立安装 GestaltX）；iOS 27.2 及以下可使用 legacy 路线，仅临时替换 `Library/Caches`，不会触碰容器根目录或证书。
 - 容器根目录交换支持崩溃恢复，并移除了 verify miss 时会丢弃原容器的破坏性逻辑。
 
 ## [1.1.1] - 2026-11-14

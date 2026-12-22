@@ -18,7 +18,7 @@ Build `12222343`.
 
 ### Fixed
 
-- Fixed certificate and App Group data loss when GestaltX runs inside LiveContainer. Protected LiveContainer/App Group containers are now refused; use an extra unused App Group or install GestaltX standalone.
+- Fixed certificate and App Group data loss when GestaltX runs inside LiveContainer. On iOS 27.3 and later protected LiveContainer/App Group containers are refused (use an extra unused App Group or install GestaltX standalone); iOS 27.2 and earlier may use the legacy `Library/Caches`-only route.
 - Made MG cache container-root swaps crash-recoverable and removed the destructive verify-miss container orphaning path.
 
 ## [1.1.1] - 2026-11-14
