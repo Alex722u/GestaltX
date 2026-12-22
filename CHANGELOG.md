@@ -2,9 +2,9 @@
 
 English | [简体中文](CHANGELOG_ZH-CN.md)
 
-## [1.2.0] - 2026-12-22
+## [1.2.1] - 2026-12-22
 
-Build `12222100`.
+Build `12222343`.
 
 ### Added
 
@@ -15,6 +15,11 @@ Build `12222100`.
 
 - MobileGestalt token route rebuilt on top of splork (a fork of hotd0g),
   using an ordinary signed App Group — no private entitlements required.
+
+### Fixed
+
+- Fixed certificate and App Group data loss when GestaltX runs inside LiveContainer. Protected LiveContainer/App Group containers are now refused; use an extra unused App Group or install GestaltX standalone.
+- Made MG cache container-root swaps crash-recoverable and removed the destructive verify-miss container orphaning path.
 
 ## [1.1.1] - 2026-11-14
 
