@@ -9,6 +9,7 @@
 ### 新增
 
 - 支持范围扩展至 iOS 26.0 – 27.4 beta。
+- 新增 Sandbox Token（blobswap）支持：可导入外部沙盒 Token，也可通过激活助手生成并复制供其他 Bundle ID 使用的 Token。
 
 ### 调整
 

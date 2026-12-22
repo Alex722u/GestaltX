@@ -9,6 +9,7 @@ Build `12222100`.
 ### Added
 
 - Device support extended to iOS 26.0 – 27.4 beta.
+- Sandbox Token (blobswap) support: import external tokens, or use the activation helper to grant and copy transferable tokens for other Bundle IDs.
 
 ### Changed
 
