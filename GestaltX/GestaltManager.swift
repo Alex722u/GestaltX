@@ -51,6 +51,9 @@ final class GestaltManager: ObservableObject {
             let target = (GestaltKeys.devicePath as NSString).deletingLastPathComponent
             let handle = GXCustomizationAccess.acquirePath(target)
             if handle >= 0 { return handle }
+            if handle == GXMGTokenError.protectedGroup.rawValue {
+                throw GestaltFailure("Blocked to protect LiveContainer's certificate and App Group data. Sign LiveContainer with an extra unused App Group, or install GestaltX standalone.")
+            }
             throw GestaltFailure("MobileGestalt access was denied. Check the OS version, signing entitlements, and Session Log.")
             #endif
         }, release: { worse_query_release($0) }, eventSink: { text in
