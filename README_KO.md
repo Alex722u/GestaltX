@@ -51,7 +51,7 @@ AI 활성화는 보통 지역 코드만 변경해도 시도할 수 있으며, �
 
 앱을 서명하려면 App Group을 하나 이상 사용할 수 있는 인증서와 프로비저닝 프로파일이 필요합니다. 앱과 내장 공유 확장 프로그램이 **동일한 App Group을 하나 이상 사용하도록** 서명하고, 재서명할 때도 확장 프로그램을 유지하세요. 앱과 확장 프로그램은 실행 시 서명에 실제로 포함된 App Group을 확인합니다. 배포되는 IPA는 개발자 인증서 대신 ad-hoc 방식으로 서명되어 있으며, SideStore와 AltStore가 재서명할 때 인식할 수 있도록 해당 권한이 포함되어 있습니다.
 
-> **LiveContainer:** **iOS 27.3 이상**에서는 LiveContainer에 사용하지 않는 App Group을 추가로 서명하지 않으면 LiveContainer 내에서 GestaltX를 사용하지 마십시오. GestaltX는 호스트의 인증서와 App Group 데이터를 보호하기 위해 MG 접근을 차단합니다. iOS 27.2 이하에서는 LiveContainer의 활성 App Group을 레거시 `Library/Caches` 전용 경로에 사용할 수 있으며 컨테이너 루트나 인증서는 건드리지 않습니다. 모든 기능을 사용하려면 단독 설치를 권장합니다.
+> **LiveContainer:** GestaltX 1.2.3은 LiveContainer 내에서 안전한 사용을 지원합니다. iOS 27.3 이상에서는 LiveContainer에 비활성이며 비어 있는 추가 App Group이 최소 하나 필요합니다(기본 SideStore + AltStore 두 그룹은 다른 스토어를 사용하지 않으면 보통 그대로 사용할 수 있습니다. 없는 경우 사용하지 않는 App Group을 추가로 서명하세요). GestaltX는 LiveContainer의 활성 App Group을 건드리지 않으며, 안전한 추가 그룹이 없으면 MG 접근을 차단합니다. iOS 27.2 이하에서는 레거시 `Library/Caches` 전용 경로를 사용합니다. App Group이 하나뿐이라면 단독 설치한 GestaltXHelper로 토큰을 생성해 가져오거나 GestaltX를 단독 설치하세요.
 
 ## 다운로드
 

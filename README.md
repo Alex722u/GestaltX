@@ -49,7 +49,7 @@ Supports **iOS / iPadOS 26.0 – 27.4 Beta**. On iOS 26 and 27.0–27.2 the Mobi
 
 Signing requires a certificate and provisioning profile with at least one usable App Group. Sign the app and its embedded share extension with at least one **common App Group**, and keep the extension when re-signing. Both processes detect their actual signed App Groups at runtime. Distributed IPAs carry ad-hoc signatures with these entitlements embedded so SideStore and AltStore can detect them when re-signing; they are not signed with a developer certificate.
 
-> **LiveContainer:** on **iOS 27.3 and later**, do not use GestaltX inside LiveContainer unless LiveContainer is signed with an extra unused App Group; GestaltX blocks MG access to protect the host's certificate and App Group data. On iOS 27.2 and earlier, GestaltX may use LiveContainer's active App Group for the legacy `Library/Caches`-only query, which does not touch the container root or certificate. A standalone install is still recommended for full functionality.
+> **LiveContainer:** GestaltX 1.2.3 supports LiveContainer safely. On iOS 27.3 and later, LiveContainer needs at least one additional non-active, empty App Group (the default SideStore + AltStore entitlement pair usually provides one if the other store is unused; otherwise sign LiveContainer with an extra unused App Group). GestaltX never touches LiveContainer's active App Group; if no safe extra group exists, MG access is blocked. On iOS 27.2 and earlier the legacy `Library/Caches`-only route is used. With only one App Group, use the standalone GestaltXHelper token flow or install GestaltX standalone.
 
 ## Download
 
