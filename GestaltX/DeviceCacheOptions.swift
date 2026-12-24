@@ -11,7 +11,7 @@ enum CacheOptionChoice: Int, CaseIterable, Identifiable {
         case .keep: "Keep Current"
         case .enable: "Enable"
         case .restoreOriginal: "Disable (Restore Original)"
-        case .chinaDefault: "Restore Defaults"
+        case .chinaDefault: "Restore China Defaults"
         }
     }
 }
@@ -145,7 +145,7 @@ enum WAPIChoice: Int, CaseIterable, Identifiable {
         case .keep: "Keep Current"
         case .disable: "Disable WAPI"
         case .restoreOriginal: "Restore Original"
-        case .chinaDefault: "Restore Defaults"
+        case .chinaDefault: "Restore China Defaults"
         }
     }
 }

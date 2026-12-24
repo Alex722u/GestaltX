@@ -4341,72 +4341,72 @@
         }
       }
     },
-    "Restore Defaults": {
+    "Restore China Defaults": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults"
+            "value": "Restore China Defaults"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "恢复默认值"
+            "value": "恢复国行默认值"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restaurar valores predeterminados"
+            "value": "Restaurar valores predeterminados de China"
           }
         },
         "fa": {
           "stringUnit": {
             "state": "translated",
-            "value": "بازگردانی پیش‌فرض‌ها"
+            "value": "بازگردانی پیش‌فرض‌های چین"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "デフォルトに戻す"
+            "value": "中国版のデフォルトに戻す"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "기본값 복원"
+            "value": "중국 기본값 복원"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Восстановить значения по умолчанию"
+            "value": "Восстановить китайские значения по умолчанию"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Varsayılanları geri yükle"
+            "value": "Çin varsayılanlarını geri yükle"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Khôi phục mặc định"
+            "value": "Khôi phục mặc định Trung Quốc"
           }
         },
         "zh-Hant-HK": {
           "stringUnit": {
             "state": "translated",
-            "value": "回復預設值"
+            "value": "回復國行預設值"
           }
         },
         "zh-Hant-TW": {
           "stringUnit": {
             "state": "translated",
-            "value": "回復預設值"
+            "value": "回復國行預設值"
           }
         }
       }
